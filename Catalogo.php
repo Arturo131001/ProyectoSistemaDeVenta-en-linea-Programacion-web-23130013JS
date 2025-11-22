@@ -20,6 +20,8 @@ include 'conexion.php';
   <link rel="stylesheet" href="css/normalize.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
+<script src="js/main.js"></script>
+<script src="js/dom.js"></script>
 <body>
 
   <!-- Encabezado con menú -->

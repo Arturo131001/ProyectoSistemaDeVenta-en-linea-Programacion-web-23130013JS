@@ -17,6 +17,8 @@
       <a href="login.php" class="btn btn--primario">Iniciar sesión</a>
   <?php endif; ?>
 </div>
+<script src="js/main.js"></script>
+<script src="js/dom.js"></script>
 <body>
 
   <!-- Encabezado con menú -->

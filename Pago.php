@@ -16,6 +16,10 @@ if (empty($_SESSION['carrito'])) {
   <link rel="stylesheet" href="css/normalize.css"/>
   <link rel="stylesheet" href="css/style.css"/>
 </head>
+
+<script src="js/validaciones.js"></script>
+<script src="js/main.js"></script>
+<script src="js/dom.js"></script>
 <body>
 
   <main class="section">

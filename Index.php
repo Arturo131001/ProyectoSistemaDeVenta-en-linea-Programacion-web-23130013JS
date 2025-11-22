@@ -17,6 +17,8 @@
   <link rel="stylesheet" href="css/normalize.css"/>
   <link rel="stylesheet" href="css/style.css"/>
 </head>
+<script src="js/main.js"></script>
+<script src="js/dom.js"></script>
 <body>
 
   <!-- Encabezado con menú -->
@@ -54,6 +56,13 @@
     <section class="hero">
       <div class="contenedor hero__inner">
         <div>
+           <div class="carousel">
+        <div class="carousel-track">
+            <img src="img/posters/your-name.jpg">
+            <img src="img/posters/pancreas.jpg">
+            <img src="img/posters/blue-lock-nagi.jpg">
+        </div>
+    </div>
           <h1>Compra tus boletos de cine online</h1>
           <p>Descubre estrenos, horarios y asientos disponibles. Paga de forma segura y recibe tu código QR directo al correo.</p>
           <div class="cta">
@@ -149,6 +158,7 @@
       <small>&copy; 2025 CineAnime</small>
       <small>Hecho para práctica académica</small>
     </div>
+    <script src="js/slider.js"></script>
   </footer>
 
 </body>
